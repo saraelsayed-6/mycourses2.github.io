@@ -1,0 +1,116 @@
+body{
+    background-color: rgb(195, 195, 233);
+    margin: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serifss;
+}
+header {
+    text-align: center;
+    background-color:rgb(1, 9, 43);
+    padding: 10px;
+    color: #a9ac0b;
+    margin-bottom: 0;
+
+}
+header ,nav ,footer{
+    border-radius: 15px;
+    
+}
+section { 
+    background-color: rgb(195, 195, 233);
+
+}
+nav{
+    text-align: center;
+    background-color:rgb(1, 9, 43) ;
+    margin-top: 0;
+}
+nav ul{
+    list-style: none;
+    display:block;
+    padding: 20px;
+    margin: 10px;
+    justify-content: center;
+    
+}
+nav ul li{
+    margin: 10px;
+    display: inline-block;
+
+}
+nav a{
+    color: rgb(107, 128, 218);
+    text-decoration: underline;
+    padding: 15px 10px;
+     margin: 20px;
+    border-radius: 5px;
+    transition: 0.6s;
+}
+nav a:active{
+    color: rgb(180, 180, 17);
+}
+nav a:hover{
+    background-color: rgba(10, 10, 85, 0.705);
+    border-radius: 15px;
+
+} 
+main{
+    padding: 20px;
+    margin-top: 15px;
+    text-align: center;
+}
+footer{
+    text-align: right;
+    background-color:rgb(1, 9, 43) ;
+    color:#a9ac0b ;
+    padding: 15px;
+}
+table{
+    text-align: center;
+    border-collapse: collapse;
+    width: 100%;
+    margin: auto;
+}
+table,th,td{
+    border-color: rgb(17, 17, 68);
+    border-radius: 5px;
+    border-style: solid;
+    padding: 10px;
+}
+th{
+    background-color: rgba(107, 107, 163, 0.973);
+    color: rgba(1, 1, 78, 0.973);
+}
+tr:hover td{
+    background-color: rgb(223, 234, 240);
+}
+
+form {
+    background-color: rgb(195, 195, 233) ;
+    margin: auto;
+    padding: 20px;
+    border-radius: 8px;
+}
+form label{
+    display: block;
+    margin-top: 10px;
+
+}
+form button{
+    display: block;
+    width: auto;
+    padding: 8px 15px; 
+    margin: 10px auto;
+} 
+
+    footer{
+    text-align: right;
+    background-color:rgb(1, 9, 43) ;
+    color:#a9ac0b ;
+    padding: 15px;
+}
+
+section a{
+    font-size: 20px;
+    display: block;
+    margin: 10px 0;
+}
